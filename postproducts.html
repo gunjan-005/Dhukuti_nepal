@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post Products Seller Dashboard</title>
+  <link rel="stylesheet" href="postproducts.css">
+  
+</head>
+<body>
+        <div>
+
+          <div class="navbar">
+            <div class="logo">
+                <img src="images/logo.jpeg" width="100px">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="">ABOUT US</a></li>
+                    <li><a href="">CONTACT US</a></li>
+                </ul>
+            </nav>
+            <div class="search-bar">
+              <form action="#" method="get">
+                <input type="text" placeholder="Search products">
+                <button type="submit">Search</button>
+              </form>
+            </div>
+            
+            <div class="side-logo">
+                <a href="#loginModal"><img src="images/people.png" style="cursor:pointer;"></a>
+
+
+                <img src="images/trolley.png" >
+            </div>
+        </div>
+        
+        <div class="container">
+         <aside class="sidebar">
+            <h2>Seller Dashboard</h2>
+        <a href="#">Manage Products</a>
+      <a href="#"class="active">Post Products</a>
+      <a href="#">Manage Payment</a>
+      <a href="#" class="logout">Log-out</a>
+    </aside>
+
+
+  <div class="main-content">
+    <div class="upload-container">
+      <h1>Upload Product</h1>
+      <form>
+        <label>Product Image:</label>
+        <input type="file" />
+
+        <label>Product Name:</label>
+        <input type="text" />
+
+        <label>Description:</label>
+        <textarea placeholder="Write about the product, materials used, story, etc."></textarea>
+
+        <label>Price:</label>
+        <input type="text" />
+
+        <button type="submit">Upload</button>
+      </form>
+
+      <div class="uploaded-products">
+        <h2>Uploaded Products</h2>
+        <table>
+          <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Price</th>
+          </tr>
+          <!-- Rows will go here -->
+        </table>
+      </div>
+    </div>
+  </div>
+</body>

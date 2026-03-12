@@ -1,0 +1,218 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4c98d;
+}
+
+/* White background behind search bar */
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: #f4c98d;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  flex-wrap: wrap;
+}
+
+.logo{
+  font-weight: bold;
+  padding: 10px 20px; 
+}
+.logo img {
+  height: 83px; 
+  width: auto;
+}
+
+
+.side-logo img {
+  height: 30px;  /* Adjust size as needed */
+  width: auto;
+  margin-left: 20px;
+  transition: transform 0.3s ease;
+
+}
+.side-logo img:hover {
+  transform: translateY(-5px);
+}
+
+.navbar{
+   display:flex;
+  align-items: center;
+  gap: 20px 10px;
+  background-color: #ffffff;
+  height: 60px    ;         
+  padding: 10px 20px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+.search-bar {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.search-bar form {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.search-bar input[type="text"] {
+  padding: 8px 15px;
+  border: none;
+  outline: none;
+  width: 250px;
+}
+
+.search-bar button {
+  padding: 8px 15px;
+  background-color: #7f5d3b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+nav{
+    flex: 1;
+    text-align: left;
+    justify-content: space-between;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+a{
+    text-decoration: none;
+    color:#050505;
+    font-weight: 400;
+}
+
+.search-bar-wrapper {
+  background-color: white;
+  padding: 30px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 15px 30px;
+  color: white;
+}
+
+.topbar .logo {
+  font-size: 24px;
+}
+
+.topbar nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.topbar nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.topbar nav input {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+}
+
+.category-title {
+  text-align: center;
+  padding: 20px;
+  font-size: 28px;
+   color:#ffffff;
+  background-color:#7f5d3b;
+  margin: 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+
+
+.product-card {
+  background-color: #ffe0b2;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s;
+  gap: 20px;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-img-container {
+  width: 100%;
+  height: 210px; /* Reduced height for more compact grid */
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.product-img-container img {
+  width: 100%;
+  height: 100%; /* Fill container height */
+  object-fit: cover; /* Crops without distortion */
+  display: block;
+}
+
+/* Optional: reduce gap between cards if grid feels tall */
+.product-grid {
+  display: flex;
+  grid-template-columns: repeat(3, 1fr);
+  
+  padding: 30px; /* Reduced padding */
+}
+
+.product-card h3 {
+  margin: 15px 0 10px;
+}
+
+.product-card p {
+  font-weight: bold;
+  color: #333;
+}
+
+.product-card button {
+  background-color: #7f5d3b;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.product-card button:hover {
+  background-color: #604127;
+}

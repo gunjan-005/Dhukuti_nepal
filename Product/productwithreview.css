@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4c98d;
+  }
+  
+  .navbar{
+  
+
+    display:flex;
+    align-items: center;
+    gap: 20px 10px;
+    background-color: #ffffff;
+    height: 60px    ;         
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    margin-top:0;
+    }
+    
+  
+  .product-container {
+    display: flex;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffe0b2;
+    border-radius: 12px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .product-image img {
+    width: 400px;
+    border-radius: 8px;
+    object-fit: cover;
+    height:fit-content;
+  
+  }
+  
+  
+  .product-info {
+    flex: 1;
+  }
+  
+  .product-info h2 {
+    color: #d2691e;
+    margin-bottom: 20px;
+    
+  }
+  
+  .review-section {
+    margin-top: 20px;
+  }
+  
+  #reviews .review {
+    background-color: #fff3e0;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #d2691e;
+  }
+  
+  #addToCartBtn, #buyNowBtn {
+    background-color: #7f5d3b;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px 5px 20px 0;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+  }
+  
+  #addToCartBtn:hover, #buyNowBtn:hover {
+    background-color: #333;
+  }
+  .seller-circle {
+    width: 40px;
+    height: 40px;
+    background-color: #4CAF50; /* You can change color */
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px; /* Space between circle and product title */
+}
+.side-logo {
+  display: flex;
+  align-items: center; /* makes icons and initials vertically centered */
+}
+
+.username {
+  font-weight: bold;
+  font-size: 14px;
+  margin: 0 8px;
+  display: flex;
+  align-items: center; /* ensures text inside is vertically centered */
+}

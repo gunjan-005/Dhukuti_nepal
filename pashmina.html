@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Page</title>
+  <link rel="stylesheet" href="pashmina.css" />
+</head>
+<body>
+
+ 
+  <div class="navbar">
+    <div class="logo">
+      <a href="index.php">
+        <img src="images/logo.jpg" width="100px" alt="Dhukuti Nepal Logo">
+      </a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="#">CONTACT US</a></li>
+      </ul>
+    </nav>
+    <div class="search-bar">
+      <form action="#" method="get">
+        <input type="text" placeholder="Search products" />
+        <button type="submit">Search</button>
+      </form>
+    </div>
+    <div class="side-logo">
+      <a href="#loginModal"><img src="./images/people.png" style="cursor:pointer;"></a>
+      <img src="./images/trolley.png" />
+    </div>
+  </div>
+
+<div class="product-page">
+
+  <div class="product-container">
+    <!-- Image -->
+    <div class="product-left">
+      <img src="images/pashmina2.jpg" alt="Pashmina" class="product-img" />
+    </div>
+
+    <!-- Right side: description above details -->
+    <div class="product-info-right">
+      <div class="product-description">
+        <p>
+          A Pashmina shawl made in Nepal is a luxurious and ultra-soft wrap crafted from the fine wool of Himalayan mountain goats, known locally as "Chyangra". Handwoven by skilled Nepali artisans, these shawls are prized for their warmth, elegance, and lightweight feel. Blending tradition with style, Nepali Pashmina is globally recognized for its quality and timeless appeal.
+
+          </p>
+      </div>
+
+      <div class="product-details">
+        <h2>Pashmina Shawl</h2>
+        <p class="price">Rs. 5000</p>
+
+        <label for="quantity">Quantity</label>
+        <div class="quantity-selector">
+          <button type="button" class="qty-btn" onclick="updateQuantity(-1)">−</button>
+          <input type="number" id="quantity" value="1" min="1" />
+          <button type="button" class="qty-btn" onclick="updateQuantity(1)">+</button>
+        </div>
+
+        <div class="product-buttons">
+          <button class="buy-now" onclick="buyNow()">Buy now</button>
+        </div>
+
+        
+      </div>
+    </div>
+
+  </div>
+
+</div>
